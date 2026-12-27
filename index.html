@@ -1,344 +1,312 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>My Portfolio</title>
-    <link rel="stylesheet" href="style.css" />
-    <link rel="stylesheet" href="media.css" />
-  </head>
-  <body>/
-    <nav id="desktop-nav">
-      <div class="logo">Samuel Tolossa</div>
-      <div>
-        <ul class="nav-links">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Samuel Tolossa, backend, DevOps and AI engineer</title>
+  <meta name="description" content="Python backend, DevOps and AI engineer in Addis Ababa. FastAPI services, RAG pipelines, device automation and the infrastructure under them." />
+  <meta name="theme-color" content="#030406" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Samuel Tolossa, backend, DevOps and AI engineer" />
+  <meta property="og:description" content="Ride the line down from orbit to Addis Ababa, and see the work on the way." />
+  <meta property="og:image" content="/og.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+</head>
+<body>
+  <a class="skip" href="#profile">Skip to content</a>
+  <canvas id="world" aria-hidden="true"></canvas>
+  <div class="scrim" aria-hidden="true"></div>
+  <div class="mist" aria-hidden="true"></div>
 
-          <li><a href="#about">About</a></li>
-          <li><a href="#experience">Experience</a></li>
-          <li><a href="#projects">Projects</a></li>
-          <li><a href="#contact">Contact</a></li>
+  <header class="bar">
+    <a class="mark" href="#top"><span>Samuel Tolossa</span><span class="geez" lang="am">ሳሙኤል ቶሎሳ</span></a>
+    <p class="bar-alt" aria-hidden="true"><b data-alt>35,786 km</b></p>
+    <p class="clock"><span data-clock>--:--</span> in Addis Ababa</p>
+    <a class="btn btn-small bar-mail" href="mailto:tolossamuel1@gmail.com">Email me</a>
+    <details class="menu">
+      <summary class="btn btn-small">Menu</summary>
+      <nav aria-label="Menu">
+        <a href="#profile">Profile</a>
+        <a href="#experience">Experience</a>
+        <a href="#systems">Systems</a>
+        <a href="#problems">Algorithms</a>
+        <a href="#code">Open code</a>
+        <a href="#toolkit">Toolkit</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </details>
+  </header>
+
+  <nav class="line" aria-label="Sections">
+    <div class="line-car" aria-hidden="true"><b data-alt>35,786 km</b><i data-layer>Geostationary orbit</i></div>
+    <ol>
+      <li><a href="#top">Station</a></li>
+      <li><a href="#profile">Profile</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#systems">Systems</a></li>
+      <li><a href="#problems">Algorithms</a></li>
+      <li><a href="#code">Open code</a></li>
+      <li><a href="#toolkit">Toolkit</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#contact">Addis Ababa</a></li>
+    </ol>
+  </nav>
+
+  <main>
+    <section class="hero" id="top">
+      <div class="hero-in">
+        <h1><span>Samuel</span> <span>Tolossa</span></h1>
+        <p class="lead">Python backend, DevOps and AI engineer in Addis Ababa. I build FastAPI services, retrieval pipelines and the infrastructure that keeps them running.</p>
+        <p class="actions">
+          <a class="btn btn-main" href="#systems">See the systems</a>
+          <a class="btn" href="https://github.com/tolossamuel" rel="me">GitHub</a>
+        </p>
+      </div>
+      <p class="hero-note"><span class="geez" lang="am" title="2280 in Ge'ez numerals">፳፪፻፹</span> The year is 2280. Scroll to ride the line down.</p>
+    </section>
+
+    <section class="sec profile" id="profile">
+      <figure class="pass" data-tilt>
+        <div class="pass-photo">
+          <img src="/img/samuel-tolossa.webp" width="880" height="1046" alt="Portrait of Samuel Tolossa in a grey suit and green-blue glasses" loading="lazy" />
+        </div>
+        <figcaption>
+          <div class="pass-name"><b>Samuel Tolossa Neda</b><span class="geez" lang="am">ሳሙኤል ቶሎሳ</span></div>
+          <dl>
+            <div><dt>Base</dt><dd>Addis Ababa, Ethiopia</dd></div>
+            <div><dt>Works</dt><dd>Remote, or relocates</dd></div>
+            <div><dt>English</dt><dd>Professional</dd></div>
+            <div><dt>Now</dt><dd>Safaricom Ethiopia</dd></div>
+          </dl>
+          <p class="mrz" aria-hidden="true">P&lt;ETHTOLOSSA&lt;NEDA&lt;&lt;SAMUEL&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;<br />BACKEND&lt;DEVOPS&lt;AI&lt;&lt;ADD&lt;&lt;GEO&lt;&lt;2280&lt;&lt;&lt;&lt;</p>
+        </figcaption>
+      </figure>
+      <div class="profile-text">
+        <h2>Four years of making software hold up in production</h2>
+        <p class="big">I write Python and FastAPI backends, build retrieval systems on top of language models, and run the servers, containers and databases underneath.</p>
+        <p>Right now I work on a large PostgreSQL migration at Safaricom Ethiopia. As a freelancer I have built a rack of 20 phones that repairs itself and a search engine over 74,175 nutrition records. Before that I led a team of four whose test-first habit cut bugs after release by 40%.</p>
+        <p>I trained at A2SV, the Google-backed fellowship, where I solved more than 1,600 algorithm problems. It still shapes how I work: understand the structure first, then write the code.</p>
+      </div>
+    </section>
+
+    <section class="sec" id="experience">
+      <h2>Experience</h2>
+      <ol class="log">
+        <li class="now">
+          <p class="when">Nov 2026 to now</p>
+          <div>
+            <h3>Senior DevOps Engineer</h3>
+            <p class="org">Safaricom Ethiopia, on contract through Exceed IT Systems</p>
+            <ul><li>Working on a large-scale PostgreSQL database migration.</li></ul>
+          </div>
+        </li>
+        <li class="now">
+          <p class="when">Sep 2024 to now</p>
+          <div>
+            <h3>Freelance Software and AI Engineer</h3>
+            <p class="org">Upwork, Top Rated, remote</p>
+            <ul>
+              <li>Designed FastAPI backends and RAG pipelines that index more than 74,175 records across production deployments.</li>
+              <li>Automated a 20-device Android hardware farm with Python and ADB. It detected every device in 60 of 60 heartbeat cycles.</li>
+              <li>Integrated OAuth 2.0, Chapa payments and identity checks over Telegram, aiming for a 48-hour turnaround.</li>
+            </ul>
+          </div>
+        </li>
+        <li>
+          <p class="when">Jul to Oct 2024</p>
+          <div>
+            <h3>Software Engineer Intern, Team Lead</h3>
+            <p class="org">Eskalate, Addis Ababa</p>
+            <ul>
+              <li>Led four engineers building a modular e-commerce app with Clean Architecture.</li>
+              <li>Made test-driven development the rule for unit and integration suites. Bugs after release fell by 40%.</li>
+              <li>Tuned the network caching layers to support more than 10,000 concurrent users.</li>
+            </ul>
+          </div>
+        </li>
+        <li>
+          <p class="when">Jan to Jun 2024</p>
+          <div>
+            <h3>AI and ML Engineering Intern</h3>
+            <p class="org">iCog Labs, Addis Ababa</p>
+            <ul>
+              <li>Built autonomous agent workflows in Python and completed every assigned training milestone.</li>
+              <li>Compared agent architectures on reasoning accuracy and task execution within an applied research team.</li>
+            </ul>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <section class="sec systems" id="systems">
+      <h2>Four systems, running</h2>
+      <p class="intro">The code behind these is private, so each one is rebuilt here as a small working model. Touch them.</p>
+
+      <article class="sys sys-farm">
+        <div class="panel" id="farm">
+          <div class="panel-head"><b>Rack, 20 bays</b><span data-out="farm-beat" aria-live="off">Cycle 0 of 60</span></div>
+          <div class="rack" data-rack></div>
+          <p class="panel-foot" data-out="farm-msg" aria-live="polite">Simulation. Select a phone to pull its cable, then watch it recover.</p>
+        </div>
+        <div class="sys-text">
+          <div>
+            <h3>PhoneFarmBox and MobiRent</h3>
+            <p class="stack">Python, ADB, Android APK, NSSM</p>
+          </div>
+          <div class="sys-body">
+            <p>Twenty Google Pixel 6 phones in one rack, used for remote eSIM testing. A Python daemon on the host maps each USB bay to the serial number of the phone sitting in it, so a phone is addressed by where it is.</p>
+            <p>A companion app on every phone reports four readiness probes: boot, socket, radio and eUICC. NSSM restarts the service by itself when something fails. The verified run answered HTTP 200 in 60 of 60 heartbeats.</p>
+          </div>
+        </div>
+      </article>
+
+      <article class="sys sys-leaf">
+        <div class="sys-text">
+          <h3>SmartFarmer AI diagnostics</h3>
+          <p class="stack">FastAPI, Gemini 1.5 Flash, Vertex AI, Docker</p>
+          <p>A farmer sends a photo of a sick plant. The service cleans the image with Pillow, asks Gemini 1.5 Flash what it sees, and returns a structured JSON diagnosis that an app can act on.</p>
+          <p>A second prototype uses Vertex AI embeddings and vector search to match a disease and pull up its treatment in real time. All of it ships as one container.</p>
+          <div class="pick" role="group" aria-label="Choose a leaf to scan" data-leaf-pick></div>
+        </div>
+        <div class="panel" id="leaf">
+          <div class="panel-head"><b>Leaf scan</b><span>Drawn sample, not model output</span></div>
+          <div class="leaf-view">
+            <canvas data-leaf role="img" aria-label="An illustrated leaf being scanned"></canvas>
+            <pre data-json aria-live="polite"></pre>
+          </div>
+        </div>
+      </article>
+
+      <article class="sys sys-food">
+        <div class="panel" id="food">
+          <canvas data-food role="img" aria-label="Thirty Ethiopian foods placed in space by similarity"></canvas>
+          <form class="food-form" data-food-form>
+            <label for="food-q">Search by taste or need</label>
+            <div class="field">
+              <input id="food-q" name="q" autocomplete="off" spellcheck="false" value="spicy lentils, high protein" />
+              <button class="btn btn-main btn-small" type="submit">Search</button>
+            </div>
+            <ol data-food-out aria-live="polite"></ol>
+          </form>
+        </div>
+        <div class="sys-text">
+          <div>
+            <h3>EthioNutrition semantic engine</h3>
+            <p class="stack">FastAPI, PostgreSQL, Qdrant, Chroma, Pinecone</p>
+          </div>
+          <div class="sys-body">
+            <p>Diet search that understands meaning. Its pipelines merge 74,175 nutrition records with USDA FoodData Central, OpenFoodFacts and barcode scans, and normalise them into one shape.</p>
+            <p>I benchmarked Chroma, Qdrant and Pinecone to find a vector store fast enough to feed both search and a language model. The model above does real cosine search in your browser, over 30 foods with hand-set vectors.</p>
+          </div>
+        </div>
+      </article>
+
+      <article class="sys sys-kyc">
+        <div class="sys-text">
+          <h3>Ethio P2P</h3>
+          <p class="stack">Python, Telegram API, Render</p>
+          <p>A trading bot that remembers where each person is. It signs people in with a one-time code, collects a national ID and a short video, holds them for review, and only then opens trading.</p>
+          <p>The same family of services includes question answering over several PDFs at once, a client for the VoidFix SMS gateway, and LENA, a job bot.</p>
+          <ol class="states" data-states></ol>
+        </div>
+        <div class="panel chat" id="kyc">
+          <div class="panel-head"><b>P2P bot</b><span data-out="kyc-state">state: new</span></div>
+          <div class="chat-log" data-chat aria-live="polite"></div>
+          <div class="chat-keys" data-keys></div>
+        </div>
+      </article>
+    </section>
+
+    <section class="sec problems" id="problems">
+      <div class="problems-text">
+        <h2>1,600 problems, one cell each</h2>
+        <p>Graphs and dynamic programming are where I spent most of my time on LeetCode and Codeforces. This grid is 40 by 40: one cell for each of the first 1,600.</p>
+        <p>The search running across it is real. Pick an algorithm, then select any open cell to move the goal.</p>
+        <div class="pick" role="group" aria-label="Search algorithm" data-algo></div>
+        <dl class="read">
+          <div><dt>Cells visited</dt><dd data-out="visited">0</dd></div>
+          <div><dt>Path cost</dt><dd data-out="path">0</dd></div>
+        </dl>
+        <p><a class="link" href="https://leetcode.com/samuel_tole/">See my LeetCode profile</a></p>
+      </div>
+      <div class="grid-wrap"><canvas data-grid role="img" aria-label="A 40 by 40 grid with a pathfinding search running across it"></canvas></div>
+    </section>
+
+    <section class="sec" id="code">
+      <h2>Open code</h2>
+      <p class="intro">Public repositories you can read line by line.</p>
+      <ul class="repos">
+        <li class="repo repo-lead">
+          <a href="https://github.com/tolossamuel/evidence-desk"><h3>Evidence Desk</h3></a>
+          <p>Paste a job post and it shows which requirements my public code backs, with a link to the file for each, and which it does not. Plain code decides every verdict, so the language model cannot oversell me.</p>
+          <p class="stack">TypeScript, Next.js, MCP server</p>
+          <p><a class="link" href="https://evidence-desk-sepia.vercel.app">Try it live</a></p>
+        </li>
+        <li class="repo repo-lead">
+          <a href="https://github.com/tolossamuel/Tourist_recommend_system"><h3>Ethiopian destination recommender</h3></a>
+          <p>Describe a trip in a sentence and get ranked places in Ethiopia. Replacing the first classifier with character n-gram search raised the share of right first answers on 24 held-out questions.</p>
+          <div class="bars" role="img" aria-label="Right first answer: first version 62 percent, this version 83 percent">
+            <span style="--v:.62"><i></i>First version, 62%</span>
+            <span style="--v:.83" class="hot"><i></i>This version, 83%</span>
+          </div>
+          <p class="stack">Python, FastAPI, scikit-learn</p>
+        </li>
+        <li class="repo"><a href="https://github.com/tolossamuel/Icog-Intern/tree/main/FAQ/fastAPI"><h3>HR assistant on a knowledge graph</h3></a><p>A Telegram and web bot. Gemini finds the topic, a MeTTa graph returns the facts, Gemini writes the answer.</p><p class="stack">Python, FastAPI, Docker</p></li>
+        <li class="repo"><a href="https://github.com/tolossamuel/E-Commerce-App"><h3>Flutter shop</h3></a><p>Sign in, catalogue, wishlist and cart, split into data, domain and presentation layers.</p><p class="stack">Dart, Flutter, BLoC</p></li>
+        <li class="repo"><a href="https://github.com/tolossamuel/Women_safty_app"><h3>Women's safety app</h3></a><p>Accounts for users and guardians, chat between them, and location lookup.</p><p class="stack">Dart, Flutter, Firebase</p></li>
+        <li class="repo"><a href="https://github.com/tolossamuel/metta-attention"><h3>Attention networks in MeTTa</h3></a><p>iCog Labs' port of OpenCog's attention allocation. I was one of about ten contributors.</p><p class="stack">MeTTa, Python</p></li>
+        <li class="repo"><a href="https://github.com/tolossamuel/simple_shell"><h3>Unix shell from scratch</h3></a><p>Commands, pipes, redirection, environment variables and signals. Written with Naol Ketema.</p><p class="stack">C</p></li>
+        <li class="repo"><a href="https://github.com/tolossamuel/Olist-E-commerce-Data-Analysis"><h3>Olist sales analysis</h3></a><p>Revenue, profit and product categories in a Brazilian marketplace's public data.</p><p class="stack">Python, pandas</p></li>
+      </ul>
+      <p><a class="link" href="https://github.com/tolossamuel?tab=repositories">All public repositories on GitHub</a></p>
+    </section>
+
+    <section class="sec" id="toolkit">
+      <h2>Toolkit</h2>
+      <p class="intro">Pick a tool to see where I used it.</p>
+      <div class="kit" data-kit></div>
+      <p class="kit-out" data-out="kit" aria-live="polite">&nbsp;</p>
+    </section>
+
+    <section class="sec" id="education">
+      <h2>Education and honours</h2>
+      <div class="edu">
+        <div class="edu-main">
+          <h3>BSc in Software Engineering</h3>
+          <p class="org">Adama Science and Technology University</p>
+          <p>Sep 2021 to Jun 2026. GPA 3.38 out of 4.00. Focus on algorithms, distributed systems, AI and software architecture.</p>
+        </div>
+        <div class="edu-main">
+          <h3>Software Engineering Fellow</h3>
+          <p class="org">Africa to Silicon Valley (A2SV), backed by Google</p>
+          <p>Intensive training in graphs, dynamic programming and advanced data structures, with more than 1,600 problems solved.</p>
+        </div>
+        <ul class="honours">
+          <li><b>ACPC regional finalist</b> Arab and Africa collegiate programming contest qualifier</li>
+          <li><b>A2SV AI Hackathon quarter-finalist</b> August 2024, among more than 600 teams</li>
         </ul>
       </div>
-    </nav>
-    <nav id="hamburger-nav">
-      <div class="logo">Samuel Tolossa</div>
-      <div class="hamburger-menu">
-        <div class="hamburger-icon" onclick="toggleMenu()">
-          <span></span>
-          <span></span>
-          <span></span>
-        </div>
-        <div class="menu-links">
-          <li><a href="#about" onclick="toggleMenu()">About</a></li>
-          <li><a href="#experience" onclick="toggleMenu()">Experience</a></li>
-          <li><a href="#projects" onclick="toggleMenu()">Projects</a></li>
+    </section>
 
-        </div>
+    <section class="contact" id="contact">
+      <div class="contact-in">
+        <h2>You have landed in Addis&nbsp;Ababa</h2>
+        <p class="lead">Need a backend, a data pipeline or a deployment that stays up? Tell me what you are building.</p>
+        <p class="mail"><a href="mailto:tolossamuel1@gmail.com">tolossamuel1@gmail.com</a> <button class="btn btn-small" type="button" data-copy>Copy address</button></p>
+        <p class="links">
+          <a href="https://www.linkedin.com/in/samuel-tolossa-048938238">LinkedIn</a>
+          <a href="https://github.com/tolossamuel" rel="me">GitHub</a>
+          <a href="https://leetcode.com/samuel_tole/">LeetCode</a>
+        </p>
       </div>
-    </nav>
-    <section id="profile">
-      <div class="section__pic-container">
-        <img src="./assets/about-pic.png" alt="Samuel Tolossa" class="circular-image" />
-      </div>
-      <div class="section__text">
-        <p class="section__text__p1">Hello, I'm</p>
-        <h1 class="title">Samuel Tolossa</h1>
-        <p class="section__text__p2">python Developer | A2vian @A2SV</p>
-        <div class="btn-container">
-          <button
-            class="btn btn-color-1"
-            onclick="window.open('./assets/personal cv.docx')"
-          >
-            Download CV
-          </button>
-          <button class="btn btn-color-1" onclick="location.href='https://www.linkedin.com/in/samuel-tolossa-048938238/'">
-            Contact Info
-          </button>
-        </div>
-        <div id="socials-container">
-          <img
-            src="./assets/linkedin.png"
-            alt="My LinkedIn profile"
-            class="icon"
-            onclick="location.href='https://www.linkedin.com/in/samuel-tolossa-048938238/'"
-          />
-          <img
-            src="./assets/github.png"
-            alt="My Github profile"
-            class="icon"
-            onclick="location.href='https://github.com/tolossamuel'"
-          />
-        </div>
-      </div>
+      <footer>
+        <p>The line to orbit is fiction. The record is not.</p>
+        <p>Earth imagery: NASA Visible Earth. City lights extended for 2280.</p>
+      </footer>
     </section>
-    <section id="about">
-      <p class="section__text__p1">Get To Know More</p>
-      <h1 class="title">About Me</h1>
-      <div class="section-container">
-        <div class="about-details-container">
-          <div class="about-containers">
-            <div class="details-container">
-              <img
-                src="./assets/experience.png"
-                alt="Experience icon"
-                class="icon"
-              />
-              <h3>Experience</h3>
-              <p>1+ years <br />Python Development</p>
-            </div>
-            <div class="details-container">
-              <img
-                src="./assets/education.png"
-                alt="Education icon"
-                class="icon"
-              />
-              <h3>Education</h3>
-              <p>Enrolling Bachelors Degree by Software Engineering<br /></p>
-            </div>
-          </div>
-          <div class="text-container">
-            <p>
-                Hello.. my name is Samuel Tolossa and I'm Python Developer. I am pursuing my Software Engineering Education at Adama Science and Technology University.
-                I have a strong background in Python programming and experience with SQL and working APIs.
-                Additionally, I am proficient in the Django web framework. I am always eager to learn and 
-                improve my skills. I am excited to contribute my expertise to new projects and collaborate with
-                other professionals in the industry.
-            </p>
-          </div>
-        </div>
-      </div>
-      
-    </section>
-    <section id="experience">
-      <p class="section__text__p1">Explore My</p>
-      <h1 class="title">Experience</h1>
-      <div class="experience-details-container">
-        <div class="about-containers">
-          <div class="details-container">
-            <h2 class="experience-sub-title">Programming Language</h2>
-            <div class="article-container">
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>HTML</h3>
-                  <p>Experienced</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>Python</h3>
-                  <p>Experienced</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>JavaScript</h3>
-                  <p>Basic</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>C++</h3>
-                  <p>Intermediate</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>SQL</h3>
-                  <p>Intermediate</p>
-                </div>
-              </article>
-            </div>
-          </div>
-          <div class="details-container">
-            <h2 class="experience-sub-title">Machine Learning </h2>
-            <div class="article-container">
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>PostgreSQL</h3>
-                  <p>Intermediate</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>Probability And Statistics</h3>
-                  <p>Intermediate</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>Python</h3>
-                  <p>Experienced</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>Git</h3>
-                  <p>Intermediate</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>Machine Learning Algorithms</h3>
-                  <p>Experienced</p>
-                </div>
-              </article>
-            </div>
-          </div>
-        </div>
-      </div>
-     
-    </section>
-    <section id="projects">
-      <p class="section__text__p1">Browse My Recent</p>
-      <h1 class="title">Projects</h1>
-      <div class="experience-details-container">
-        <div class="about-containers">
-          <div class="details-container color-container">
-            <div class="article-container">
-              <img
-                src="./assets/project-1.png"
-                alt="Project 1"
-                class="project-img"
-              />
-            </div>
-            <h2 class="experience-sub-title project-title">Transportation</h2>
-            <div class="btn-container">
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="location.href='https://github.com/tolossamuel/Transport'"
-              >
-                Github
-              </button>
-            </div>
-          </div>
-          <div class="details-container color-container">
-            <div class="article-container">
-              <img
-                src="./assets/project-2.png"
-                alt="Project 2"
-                class="project-img"
-              />
-            </div>
-            <h2 class="experience-sub-title project-title">Project Two</h2>
-            <div class="btn-container">
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="location.href='https://github.com/tolossamuel/Social-media'"
-              >
-                Github
-              </button>
-            
-            </div>
-          </div>
-          <div class="details-container color-container">
-            <div class="article-container">
-              <img
-                src="./assets/project-3.png"
-                alt="Project 3"
-                class="project-img"
-              />
-            </div>
-            <h2 class="experience-sub-title project-title">Project Three</h2>
-            <div class="btn-container">
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="location.href='https://github.com/tolossamuel/CSEC-members'"
-              >
-                Github
-              </button>
-              
-            </div>
-          </div>
-        </div>
-      </div>
-      
-    </section>
-    <section id="contact">
-      <p class="section__text__p1">Get in Touch</p>
-      <h1 class="title">Contact Me</h1>
-      <div class="contact-info-upper-container">
-        <div class="contact-info-container">
-          <img
-            src="./assets/email.png"
-            alt="Email icon"
-            class="icon contact-icon email-icon"
-          />
-          <p><a href="mailto:examplemail@gmail.com">Example@gmail.com</a></p>
-        </div>
-        <div class="contact-info-container">
-          <img
-            src="./assets/linkedin.png"
-            alt="LinkedIn icon"
-            class="icon contact-icon"
-          />
-          <p><a href="https://www.linkedin.com/in/samuel-tolossa-048938238/">LinkedIn</a></p>
-        </div>
-      </div>
-    </section>
-    <footer>
-      <nav>
-        <div class="nav-links-container">
-          <ul class="nav-links">
-            <li><a href="#about">About</a></li>
-            <li><a href="#experience">Experience</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#contact">Contact</a></li>
-          </ul>
-        </div>
-      </nav>
-     
-    </footer>
-    <script src="script.js"></script>
-  </body>
+  </main>
+  <script type="module" src="/src/main.ts"></script>
+</body>
 </html>

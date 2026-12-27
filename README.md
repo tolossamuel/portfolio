@@ -1,106 +1,49 @@
+# Portfolio, year 2280
 
-# Personal Portfolio Website Overview
+The portfolio of [Samuel Tolossa](https://github.com/tolossamuel), Python backend, DevOps and AI engineer in Addis Ababa.
 
-Welcome to my personal portfolio website repository! This README provides an overview of the structure, technologies used, and features of my portfolio website.
+The page is a descent. It opens at a station in geostationary orbit, follows a space elevator down through real altitudes, and lands in Addis Ababa. The newest work is at the top and the contact details are on the ground.
 
-## Table of Contents
+![The opening view: a station above Earth, with the line running down to Addis Ababa](public/og.jpg)
 
-1. Introduction
-2. Technologies Used
-3. Features
-4. How to Use
-5. Customization
-6. Support and Feedback
+## What is inside
 
-## Introduction
+| Part | What it does | File |
+| --- | --- | --- |
+| Orbit | Earth from NASA imagery with day, night, cloud, relief and air shaders, and a station built from code | `src/scene/orbit.ts`, `src/scene/station.ts` |
+| City | Addis Ababa in 2280 at sunrise, about 2,700 generated towers under the Entoto ridge | `src/scene/city.ts` |
+| Phone rack | 20 phones with heartbeats and four readiness probes. Pull a cable and it recovers | `src/instruments/farm.ts` |
+| Leaf scan | A drawn leaf, scanned into structured JSON | `src/instruments/leaf.ts` |
+| Food search | Real cosine search over 30 Ethiopian foods, placed with PCA | `src/instruments/food.ts` |
+| Identity check | The bot's conversation as a state machine | `src/instruments/kyc.ts` |
+| Pathfinding | A*, Dijkstra and breadth first search on a 40 by 40 grid | `src/instruments/grid.ts` |
 
-My personal portfolio website is a showcase of my skills, projects, and experiences. It serves as a central hub for visitors to learn more about me, view my work, and get in touch for collaboration or inquiries. The website is designed with a clean and modern interface to highlight key information and provide a seamless user experience.
+The project demos are small models made for this page. They do not contain client code or data.
 
-## Technologies Used
+## Run it
 
-* **Frontend** :
-* HTML5
-* CSS3 (including CSS frameworks like Bootstrap)
-* JavaScript (including libraries like jQuery)
-* Responsive design for mobile and desktop
-* **Backend (optional)** :
-* Node.js, Express.js (if dynamic features or a backend server are needed)
-* Database technologies (e.g., MongoDB, PostgreSQL) if storing user data or content management
+Node.js 20.19 or later.
 
-## Features
+```bash
+npm install
+npm run dev
+```
 
-1. **Home Page** : Introduces myself and provides a brief overview of my skills and expertise.
-2. **Portfolio Section** : Showcases my projects with descriptions, images, and links to GitHub or live demos.
-3. **Resume/CV** : Provides a downloadable link to my resume or CV for visitors to review my qualifications.
-4. **Contact Form** : Allows visitors to send messages directly to my email or through a contact form on the website.
-5. **Blog (optional)** : Includes a blog section to share insights, tutorials, or thoughts on relevant topics.
-6. **Testimonials** : Displays testimonials or reviews from clients or colleagues to build credibility.
-7. **Social Media Links** : Links to my professional social media profiles (LinkedIn, GitHub, etc.) for networking.
+## Publish it
 
-## How to Use
+Import the repository in Vercel and press Deploy. `vercel.json` already sets the framework, so there is nothing to fill in.
 
-1. Clone the repository to your local machine.
-2. Open the `index.html` file in your web browser to view the website locally.
-3. Customize the content, styles, and functionality according to your preferences.
+## Change it
 
-Certainly! Here's an overview of what you might include in the README for your personal portfolio website:
+- Words, jobs, projects and links: `index.html`
+- Tools and where they were used: `src/instruments/kit.ts`
+- Colours and type: the variables at the top of `src/styles.css`
+- Photo: `public/img/samuel-tolossa.webp`
 
----
+## Access
 
-# Personal Portfolio Website Overview
+The text loads before the 3D view and works without it. Every demo can be used from the keyboard except choosing a new goal on the pathfinding grid. With reduced motion turned on, the scenes hold still. On slow machines the 3D view lowers its own resolution.
 
-Welcome to my personal portfolio website repository! This README provides an overview of the structure, technologies used, and features of my portfolio website.
+## Credits
 
-## Table of Contents
-
-1. [Introduction](## Introduction)
-2. [Technologies Used](Technologies Used)
-3. Features
-4. How to Use
-5. Customization
-6. Support and Feedback
-
----
-
-## Introduction
-
-My personal portfolio website is a showcase of my skills, projects, and experiences. It serves as a central hub for visitors to learn more about me, view my work, and get in touch for collaboration or inquiries. The website is designed with a clean and modern interface to highlight key information and provide a seamless user experience.
-
-## Technologies Used
-
-* **Frontend** :
-* HTML5
-* CSS3 (including CSS frameworks like Bootstrap)
-* JavaScript (including libraries like jQuery)
-* Responsive design for mobile and desktop
-* **Backend (optional)** :
-* Node.js, Express.js (if dynamic features or a backend server are needed)
-* Database technologies (e.g., MongoDB, PostgreSQL) if storing user data or content management
-
-## Features
-
-1. **Home Page** : Introduces myself and provides a brief overview of my skills and expertise.
-2. **Portfolio Section** : Showcases my projects with descriptions, images, and links to GitHub or live demos.
-3. **Resume/CV** : Provides a downloadable link to my resume or CV for visitors to review my qualifications.
-4. **Contact Form** : Allows visitors to send messages directly to my email or through a contact form on the website.
-5. **Blog (optional)** : Includes a blog section to share insights, tutorials, or thoughts on relevant topics.
-6. **Testimonials** : Displays testimonials or reviews from clients or colleagues to build credibility.
-7. **Social Media Links** : Links to my professional social media profiles (LinkedIn, GitHub, etc.) for networking.
-
-## How to Use
-
-1. Clone the repository to your local machine.
-2. Open the `index.html` file in your web browser to view the website locally.
-3. Customize the content, styles, and functionality according to your preferences.
-
-## Customization
-
-* **Content** : Update the text, images, and project descriptions in the HTML files to reflect your own portfolio.
-* **Styles** : Modify the CSS files or use CSS frameworks to change the layout, colors, fonts, and overall design.
-* **Functionality** : Add or remove features based on your needs, such as adding interactive elements, animations, or backend functionality.
-
-## Support and Feedback
-
-If you encounter any issues or have suggestions for improvement, feel free to create an issue or reach out to me directly. Your feedback is valuable and helps me improve my portfolio website for a better user experience.
-
-Thank you for visiting my portfolio and I hope you enjoy exploring my work and accomplishments!
+Earth imagery: NASA Visible Earth, by way of [three-globe](https://github.com/vasturiano/three-globe) (MIT). Night lights over Africa were extended for the story. Type: Mona Sans and Noto Sans Ethiopic (SIL Open Font License). 3D: [three.js](https://threejs.org) (MIT).
